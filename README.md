@@ -2,7 +2,9 @@
 
 [Open the report](https://nadercr7.github.io/retail-cancellation-audit/) · [Excel workbook](Audit.xlsx) · [Monthly totals](monthly.csv) · [Market totals](markets.csv)
 
-![January to November 2011 cancellation totals](cover.png)
+![Nine days in December](overview.png)
+
+[Case study](https://nadercr7.github.io/work/retail-cancellation-audit/)
 
 ## Where would I start a credit review?
 
