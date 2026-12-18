@@ -1,0 +1,6 @@
+source.zip
+__pycache__/
+.venv/
+.env
+~$*
+
